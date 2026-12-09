@@ -20,7 +20,7 @@ permissions:
 env:
   # the zevic that builds and tests the package
   # zevpm reads lib_dirs and include_dirs from [native] since the commit after v0.4.6 (absolute directories since the one after that) (it is in 0.4.7); this is v0.5.0
-  ZEVIC_REF: v0.9.0
+  ZEVIC_REF: v0.11.0
 
 jobs:
   test:
